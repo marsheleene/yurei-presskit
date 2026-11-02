@@ -22,7 +22,7 @@ function FactSheet() {
 
       <h3>Platforms:</h3>
       <ul>
-        <li className="my-4"><a className="factsheet-link" href="https://store.steampowered.com/app/" target="_blank" rel="noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Steam_icon_logo.svg" className="social-icon" aria-hidden="true" />・Steam</a></li>
+        <li className="my-4"><a className="factsheet-link" href="" target="_blank" rel="noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Steam_icon_logo.svg" className="social-icon" aria-hidden="true" />・Steam (TBA)</a></li>
         <li className="my-4"><a className="factsheet-link" href="https://cybertoasty.itch.io/yurei" target="_blank" rel="noopener noreferrer"><img src="https://static.itch.io/images/itchio-textless-white.svg" className="social-icon" aria-hidden="true" />・itch.io</a></li>
       </ul>
 

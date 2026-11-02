@@ -8,6 +8,38 @@ function Credits() {
       <h3>Team Yūrei - Developers</h3>
       <ul>
         <li className="my-2">
+          <h4>Armand BLANCHOT</h4>
+          <p>2D/3D Artist</p>
+        </li>
+        <li className="my-2">
+          <h4>Tanguy BRUSCHI</h4>
+          <p>Sound Designer & Composer</p>
+        </li>
+        <li className="my-2">
+          <h4>Timothée DRUGEON</h4>
+          <p>Game & Level Designer</p>
+        </li>
+        <li className="my-2">
+          <h4>Matthieu GOLSENNE</h4>
+          <p>Game & Narrative Designer</p>
+        </li>
+        <li className="my-2">
+          <h4>Marie KEROB</h4>
+          <p>UI & 3D Artist, Technical Animator</p>
+        </li>
+        <li className="my-2">
+          <h4>Lilian ROZE</h4>
+          <p>2D/3D Artist</p>
+        </li>
+        <li className="my-2">
+          <h4>Baptiste RUBERTE</h4>
+          <p>Gameplay & System Programmer</p>
+        </li>
+      </ul>
+
+      <h3>Team Yūrei Vertical Slice - Developers</h3>
+      <ul>
+        <li className="my-2">
           <h4>Lily BEAUHAIRE</h4>
           <p>UX/UI Consultant</p>
         </li>
@@ -55,7 +87,7 @@ function Credits() {
 
       <Spacing />
 
-      <h3>Collaborators</h3>
+      <h3>Vertical Slice - Collaborators</h3>
       <ul>
         <li className="my-2">
           <h4>Lud.e CHATIN</h4>
