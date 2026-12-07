@@ -22,7 +22,7 @@ function Awards() {
 
       <Spacing />
 
-      <iframe src="https://www.youtube.com/embed/TIpxXxZ-_dM?start=8187" className="block w-full max-w-[28rem] aspect-video mx-auto" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+      <iframe src="https://www.youtube.com/embed/TIpxXxZ-_dM?start=8187" className="block w-full max-w-[28rem] aspect-video mx-auto" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
 
       <Spacing />
 
