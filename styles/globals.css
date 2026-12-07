@@ -39,7 +39,7 @@ h1 {
 }
 
 h2 {
-  @apply my-2.5 text-xl font-bold tracking-wider;
+  @apply my-2.5 text-xl font-bold tracking-wider text-center;
 }
 
 h2::before {

@@ -3,7 +3,7 @@ import Spacing from '@/Components/Spacing'
 function Features() {
   return (
     <>
-      <h2>Main features</h2>
+      <h2 id="features">Main features</h2>
 
       <p>
         The game features a<b> unique mechanic</b>: at any point, the player can <b>skim through the manga's pages</b> and <b>rewrite</b> (replay) any page they have already visited

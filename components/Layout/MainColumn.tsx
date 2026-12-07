@@ -1,6 +1,7 @@
 import Synopsis from '@/Presskit/Synopsis/Synopsis'
 import About from '@/Presskit/About/About'
 import Features from '@/Presskit/Features/Features'
+import Awards from '@/Presskit/Awards/Awards'
 import Videos from '@/Presskit/Videos/Videos'
 import Images from '@/Presskit/Images/Images'
 import Logos from '@/Presskit/Logos/Logos'
@@ -35,6 +36,8 @@ function MainColumn(props:any) {
             <About />
 
             <Features />
+
+            <Awards />
             
             <Separator />
 
