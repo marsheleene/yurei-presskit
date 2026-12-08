@@ -28,7 +28,7 @@ function About() {
       </p>
 
       <p>
-        These intentions began to take shape as a <b>vertical slice</b> during our end-of-year project, which received <b>overwhelmingly positive feedback</b>
+        These intentions began to take shape as a <b>demo</b> during our graduation project, which received <b>overwhelmingly positive feedback</b>
         at the different festivals we attended. 
         This encouraged us to keep developing the game for people who love <b>experimental and narrative-driven games</b> as well as <b>mangas and horror</b>.
       </p>

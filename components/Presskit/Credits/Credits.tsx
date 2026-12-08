@@ -37,7 +37,10 @@ function Credits() {
         </li>
       </ul>
 
-      <h3>Team Yūrei Vertical Slice - Developers</h3>
+      <Spacing />
+      <Spacing />
+
+      <h3>Graduation project - Developers</h3>
       <ul>
         <li className="my-2">
           <h4>Lily BEAUHAIRE</h4>
@@ -87,7 +90,7 @@ function Credits() {
 
       <Spacing />
 
-      <h3>Vertical Slice - Collaborators</h3>
+      <h3>Graduation project - Collaborators</h3>
       <ul>
         <li className="my-2">
           <h4>Lud.e CHATIN</h4>
